@@ -1,0 +1,183 @@
+{
+ "data": [
+  {
+   "attributes": {
+    "bearing": 240,
+    "carriages": [
+     {
+      "label": "3852",
+      "occupancy_status": "NO_DATA_AVAILABLE",
+      "occupancy_percentage": null
+     },
+     {
+      "label": "3686",
+      "occupancy_status": "NO_DATA_AVAILABLE",
+      "occupancy_percentage": null
+     }
+    ],
+    "current_status": "INCOMING_AT",
+    "current_stop_sequence": 110,
+    "direction_id": 0,
+    "label": "3852-3686",
+    "latitude": 42.35164,
+    "longitude": -71.07172,
+    "occupancy_status": null,
+    "revenue": "REVENUE",
+    "speed": null,
+    "updated_at": "2026-12-27T15:41:56-05:00"
+   },
+   "id": "G-10019",
+   "links": {
+    "self": "/vehicles/G-10019"
+   },
+   "relationships": {
+    "route": {
+     "data": {
+      "id": "Green-E",
+      "type": "route"
+     }
+    },
+    "stop": {
+     "data": {
+      "id": "70155",
+      "type": "stop"
+     }
+    },
+    "trip": {
+     "data": {
+      "id": "80085650",
+      "type": "trip"
+     }
+    }
+   },
+   "type": "vehicle"
+  },
+  {
+   "attributes": {
+    "bearing": 75,
+    "carriages": [
+     {
+      "label": "0739",
+      "occupancy_status": "NO_DATA_AVAILABLE",
+      "occupancy_percentage": null
+     },
+     {
+      "label": "0738",
+      "occupancy_status": "NO_DATA_AVAILABLE",
+      "occupancy_percentage": null
+     },
+     {
+      "label": "0703",
+      "occupancy_status": "NO_DATA_AVAILABLE",
+      "occupancy_percentage": null
+     },
+     {
+      "label": "0702",
+      "occupancy_status": "NO_DATA_AVAILABLE",
+      "occupancy_percentage": null
+     },
+     {
+      "label": "0704",
+      "occupancy_status": "NO_DATA_AVAILABLE",
+      "occupancy_percentage": null
+     },
+     {
+      "label": "0705",
+      "occupancy_status": "NO_DATA_AVAILABLE",
+      "occupancy_percentage": null
+     }
+    ],
+    "current_status": "IN_TRANSIT_TO",
+    "current_stop_sequence": 70,
+    "direction_id": 1,
+    "label": "0739",
+    "latitude": 42.38019,
+    "longitude": -71.02106,
+    "occupancy_status": null,
+    "revenue": "REVENUE",
+    "speed": null,
+    "updated_at": "2026-12-27T15:42:19-05:00"
+   },
+   "id": "B-548D6179",
+   "links": {
+    "self": "/vehicles/B-548D6179"
+   },
+   "relationships": {
+    "route": {
+     "data": {
+      "id": "Blue",
+      "type": "route"
+     }
+    },
+    "stop": {
+     "data": {
+      "id": "70052",
+      "type": "stop"
+     }
+    },
+    "trip": {
+     "data": {
+      "id": "ADDED-1585201518",
+      "type": "trip"
+     }
+    }
+   },
+   "type": "vehicle"
+  },
+  {
+   "attributes": {
+    "bearing": 60,
+    "carriages": [
+     {
+      "label": "3621",
+      "occupancy_status": "NO_DATA_AVAILABLE",
+      "occupancy_percentage": null
+     },
+     {
+      "label": "3813",
+      "occupancy_status": "NO_DATA_AVAILABLE",
+      "occupancy_percentage": null
+     }
+    ],
+    "current_status": "IN_TRANSIT_TO",
+    "current_stop_sequence": 580,
+    "direction_id": 1,
+    "label": "3621-3813",
+    "latitude": 42.34997,
+    "longitude": -71.07748,
+    "occupancy_status": null,
+    "revenue": "REVENUE",
+    "speed": null,
+    "updated_at": "2026-12-27T15:42:15-05:00"
+   },
+   "id": "G-10144",
+   "links": {
+    "self": "/vehicles/G-10144"
+   },
+   "relationships": {
+    "route": {
+     "data": {
+      "id": "Green-B",
+      "type": "route"
+     }
+    },
+    "stop": {
+     "data": {
+      "id": "70156",
+      "type": "stop"
+     }
+    },
+    "trip": {
+     "data": {
+      "id": "80085055",
+      "type": "trip"
+     }
+    }
+   },
+   "type": "vehicle"
+  }
+ ],
+ "jsonapi": {
+  "version": "1.0"
+ }
+}
