@@ -1,0 +1,275 @@
+stop_id,stop_name,platform_name,parent_station_id,station_name,latitude,longitude
+170136,Babcock Street,Park Street & North,place-babck,Babcock Street,42.351538,-71.119553
+170137,Babcock Street,Boston College,place-babck,Babcock Street,42.351695,-71.120257
+170140,Amory Street,Park Street & North,place-amory,Amory Street,42.350901,-71.114318
+170141,Amory Street,Boston College,place-amory,Amory Street,42.351066,-71.115027
+70001,Forest Hills,Orange Line,place-forhl,Forest Hills,42.300926,-71.114129
+70002,Green Street,Forest Hills,place-grnst,Green Street,42.309832,-71.108059
+70003,Green Street,Oak Grove,place-grnst,Green Street,42.309796,-71.107988
+70004,Stony Brook,Forest Hills,place-sbmnl,Stony Brook,42.317062,-71.104248
+70005,Stony Brook,Oak Grove,place-sbmnl,Stony Brook,42.317062,-71.104248
+70006,Jackson Square,Forest Hills,place-jaksn,Jackson Square,42.323183,-71.099919
+70007,Jackson Square,Oak Grove,place-jaksn,Jackson Square,42.323166,-71.099849
+70008,Roxbury Crossing,Forest Hills,place-rcmnl,Roxbury Crossing,42.330671,-71.096121
+70009,Roxbury Crossing,Oak Grove,place-rcmnl,Roxbury Crossing,42.33064,-71.09604
+70010,Ruggles,Forest Hills,place-rugg,Ruggles,42.33649,-71.089684
+70011,Ruggles,Oak Grove,place-rugg,Ruggles,42.336451,-71.089635
+70012,Massachusetts Avenue,Forest Hills,place-masta,Massachusetts Avenue,42.340927,-71.084188
+70013,Massachusetts Avenue,Oak Grove,place-masta,Massachusetts Avenue,42.340892,-71.084124
+70014,Back Bay,Forest Hills,place-bbsta,Back Bay,42.34735,-71.075727
+70015,Back Bay,Oak Grove,place-bbsta,Back Bay,42.34735,-71.075727
+70016,Tufts Medical Center,Forest Hills,place-tumnl,Tufts Medical Center,42.349662,-71.063917
+70017,Tufts Medical Center,Oak Grove,place-tumnl,Tufts Medical Center,42.349662,-71.063917
+70018,Chinatown,Forest Hills,place-chncl,Chinatown,42.352547,-71.062752
+70019,Chinatown,Oak Grove,place-chncl,Chinatown,42.352547,-71.062752
+70020,Downtown Crossing,Forest Hills,place-dwnxg,Downtown Crossing,42.355111,-71.061004
+70021,Downtown Crossing,Oak Grove,place-dwnxg,Downtown Crossing,42.35588,-71.059978
+70022,State,Forest Hills,place-state,State,42.358978,-71.057598
+70023,State,Oak Grove,place-state,State,42.358978,-71.057598
+70024,Haymarket,Forest Hills,place-haecl,Haymarket,42.363021,-71.05829
+70025,Haymarket,Oak Grove,place-haecl,Haymarket,42.363021,-71.05829
+70026,North Station,Forest Hills,place-north,North Station,42.36528,-71.060205
+70027,North Station,Oak Grove,place-north,North Station,42.36528,-71.060205
+70028,Community College,Forest Hills,place-ccmnl,Community College,42.373622,-71.069533
+70029,Community College,Oak Grove,place-ccmnl,Community College,42.373622,-71.069533
+70030,Sullivan Square,Forest Hills,place-sull,Sullivan Square,42.383975,-71.076994
+70031,Sullivan Square,Oak Grove,place-sull,Sullivan Square,42.383975,-71.076994
+70032,Wellington,Forest Hills,place-welln,Wellington,42.401505,-71.077252
+70033,Wellington,Oak Grove,place-welln,Wellington,42.401507,-71.07715
+70034,Malden Center,Forest Hills,place-mlmnl,Malden Center,42.426677,-71.074381
+70035,Malden Center,Oak Grove,place-mlmnl,Malden Center,42.426662,-71.074314
+70036,Oak Grove,Orange Line,place-ogmnl,Oak Grove,42.437735,-71.070875
+70038,Bowdoin,Wonderland,place-bomnl,Bowdoin,42.361365,-71.062037
+70039,Government Center,Bowdoin,place-gover,Government Center,42.359705,-71.059215
+70040,Government Center,Wonderland,place-gover,Government Center,42.359705,-71.059215
+70041,State,Bowdoin,place-state,State,42.358978,-71.057598
+70042,State,Wonderland,place-state,State,42.358978,-71.057598
+70043,Aquarium,Bowdoin,place-aqucl,Aquarium,42.359784,-71.051652
+70044,Aquarium,Wonderland,place-aqucl,Aquarium,42.359784,-71.051652
+70045,Maverick,Bowdoin,place-mvbcl,Maverick,42.3691186,-71.0395296
+70046,Maverick,Wonderland,place-mvbcl,Maverick,42.3691186,-71.0395296
+70047,Airport,Bowdoin,place-aport,Airport,42.374262,-71.030395
+70048,Airport,Wonderland,place-aport,Airport,42.374262,-71.030395
+70049,Wood Island,Bowdoin,place-wimnl,Wood Island,42.37974,-71.022818
+70050,Wood Island,Wonderland,place-wimnl,Wood Island,42.379671,-71.022783
+70051,Orient Heights,Bowdoin,place-orhte,Orient Heights,42.386909,-71.004809
+70052,Orient Heights,Wonderland,place-orhte,Orient Heights,42.386842,-71.004767
+70053,Suffolk Downs,Bowdoin,place-sdmnl,Suffolk Downs,42.390422,-70.997323
+70054,Suffolk Downs,Wonderland,place-sdmnl,Suffolk Downs,42.39061,-70.99703
+70055,Beachmont,Bowdoin,place-bmmnl,Beachmont,42.397219,-70.992647
+70056,Beachmont,Wonderland,place-bmmnl,Beachmont,42.397204,-70.992551
+70057,Revere Beach,Bowdoin,place-rbmnl,Revere Beach,42.40776,-70.992586
+70058,Revere Beach,Wonderland,place-rbmnl,Revere Beach,42.407874,-70.992497
+70059,Wonderland,Bowdoin,place-wondl,Wonderland,42.413514,-70.991714
+70060,Wonderland,Exit Only,place-wondl,Wonderland,42.413361,-70.991685
+70061,Alewife,Red Line,place-alfcl,Alewife,42.396148,-71.140698
+70063,Davis,Ashmont/Braintree,place-davis,Davis,42.39674,-71.121815
+70064,Davis,Alewife,place-davis,Davis,42.39674,-71.121815
+70065,Porter,Ashmont/Braintree,place-portr,Porter,42.3884,-71.119149
+70066,Porter,Alewife,place-portr,Porter,42.3884,-71.119149
+70067,Harvard,Ashmont/Braintree,place-harsq,Harvard,42.374663,-71.118814
+70068,Harvard,Alewife,place-harsq,Harvard,42.374663,-71.118814
+70069,Central,Ashmont/Braintree,place-cntsq,Central,42.365304,-71.103621
+70070,Central,Alewife,place-cntsq,Central,42.365379,-71.103554
+70071,Kendall/MIT,Ashmont/Braintree,place-knncl,Kendall/MIT,42.362355,-71.085605
+70072,Kendall/MIT,Alewife,place-knncl,Kendall/MIT,42.362434,-71.085591
+70073,Charles/MGH,Ashmont/Braintree,place-chmnl,Charles/MGH,42.361187,-71.071505
+70074,Charles/MGH,Alewife,place-chmnl,Charles/MGH,42.361263,-71.071602
+70075,Park Street,Ashmont/Braintree,place-pktrm,Park Street,42.356557,-71.062974
+70076,Park Street,Alewife,place-pktrm,Park Street,42.356645,-71.0629
+70077,Downtown Crossing,Ashmont/Braintree,place-dwnxg,Downtown Crossing,42.354672,-71.059426
+70078,Downtown Crossing,Alewife,place-dwnxg,Downtown Crossing,42.354763,-71.059375
+70079,South Station,Ashmont/Braintree,place-sstat,South Station,42.352547,-71.055171
+70080,South Station,Alewife,place-sstat,South Station,42.352645,-71.055094
+70081,Broadway,Ashmont/Braintree,place-brdwy,Broadway,42.342622,-71.056967
+70082,Broadway,Alewife,place-brdwy,Broadway,42.342622,-71.056967
+70083,Andrew,Ashmont/Braintree,place-andrw,Andrew,42.330154,-71.057655
+70084,Andrew,Alewife,place-andrw,Andrew,42.330154,-71.057655
+70085,JFK/UMass,Ashmont,place-jfk,JFK/UMass,42.320632,-71.052514
+70086,JFK/UMass,Alewife (from Ashmont),place-jfk,JFK/UMass,42.320637,-71.052473
+70087,Savin Hill,Ashmont,place-shmnl,Savin Hill,42.310603,-71.053678
+70088,Savin Hill,Alewife,place-shmnl,Savin Hill,42.310591,-71.053612
+70089,Fields Corner,Ashmont,place-fldcr,Fields Corner,42.299993,-71.062021
+70090,Fields Corner,Alewife,place-fldcr,Fields Corner,42.299935,-71.061945
+70091,Shawmut,Ashmont,place-smmnl,Shawmut,42.2931258,-71.065738
+70092,Shawmut,Alewife,place-smmnl,Shawmut,42.2931258,-71.065738
+70093,Ashmont,Exit Only,place-asmnl,Ashmont,42.284508,-71.063833
+70094,Ashmont,Alewife,place-asmnl,Ashmont,42.28453,-71.063725
+70095,JFK/UMass,Braintree,place-jfk,JFK/UMass,42.320418,-71.052287
+70096,JFK/UMass,Alewife (from Braintree),place-jfk,JFK/UMass,42.320434,-71.052215
+70097,North Quincy,Braintree,place-nqncy,North Quincy,42.27577,-71.030194
+70098,North Quincy,Alewife,place-nqncy,North Quincy,42.275802,-71.030144
+70099,Wollaston,Braintree,place-wlsta,Wollaston,42.266762,-71.020542
+70100,Wollaston,Alewife,place-wlsta,Wollaston,42.266788,-71.020457
+70101,Quincy Center,Braintree,place-qnctr,Quincy Center,42.251809,-71.005409
+70102,Quincy Center,Alewife,place-qnctr,Quincy Center,42.251809,-71.005409
+70103,Quincy Adams,Braintree,place-qamnl,Quincy Adams,42.233391,-71.007153
+70104,Quincy Adams,Alewife,place-qamnl,Quincy Adams,42.233391,-71.007153
+70105,Braintree,Red Line,place-brntn,Braintree,42.207424,-71.001645
+70106,Boston College,Park Street & North,place-lake,Boston College,42.340149,-71.167029
+70107,Boston College,Exit Only,place-lake,Boston College,42.34024,-71.166849
+70110,South Street,Park Street & North,place-sougr,South Street,42.339371,-71.157057
+70111,South Street,Boston College,place-sougr,South Street,42.339581,-71.157499
+70112,Chestnut Hill Avenue,Park Street & North,place-chill,Chestnut Hill Avenue,42.33873,-71.152526
+70113,Chestnut Hill Avenue,Boston College,place-chill,Chestnut Hill Avenue,42.33829,-71.153025
+70114,Chiswick Road,Park Street & North,place-chswk,Chiswick Road,42.340808,-71.150633
+70115,Chiswick Road,Boston College,place-chswk,Chiswick Road,42.34054,-71.15114
+70116,Sutherland Road,Park Street & North,place-sthld,Sutherland Road,42.341589,-71.146089
+70117,Sutherland Road,Boston College,place-sthld,Sutherland Road,42.341577,-71.146607
+70120,Washington Street,Park Street & North,place-wascm,Washington Street,42.344329,-71.142385
+70121,Washington Street,Boston College,place-wascm,Washington Street,42.343974,-71.142731
+70124,Warren Street,Park Street & North,place-wrnst,Warren Street,42.348285,-71.140436
+70125,Warren Street,Boston College,place-wrnst,Warren Street,42.348819,-71.140051
+70126,Allston Street,Park Street & North,place-alsgr,Allston Street,42.348649,-71.137881
+70127,Allston Street,Boston College,place-alsgr,Allston Street,42.348546,-71.137362
+70128,Griggs Street,Park Street & North,place-grigg,Griggs Street,42.348747,-71.1345
+70129,Griggs Street,Boston College,place-grigg,Griggs Street,42.348919,-71.134305
+70130,Harvard Avenue,Park Street & North,place-harvd,Harvard Avenue,42.350263,-71.131298
+70131,Harvard Avenue,Boston College,place-harvd,Harvard Avenue,42.350602,-71.130727
+70134,Packard's Corner,Park Street & North,place-brico,Packard's Corner,42.351891,-71.125067
+70135,Packard's Corner,Boston College,place-brico,Packard's Corner,42.351651,-71.12551
+70144,Boston University Central,Park Street & North,place-bucen,Boston University Central,42.350013,-71.106902
+70145,Boston University Central,Boston College,place-bucen,Boston University Central,42.350148,-71.107455
+70146,Boston University East,Park Street & North,place-buest,Boston University East,42.349659,-71.103989
+70147,Boston University East,Boston College,place-buest,Boston University East,42.349811,-71.104657
+70148,Blandford Street,Park Street & North,place-bland,Blandford Street,42.349165,-71.099821
+70149,Blandford Street,Boston College,place-bland,Blandford Street,42.349276,-71.100213
+70150,Kenmore,Park Street & North,place-kencl,Kenmore,42.348878,-71.095092
+70151,Kenmore,"Cleveland Circle, Riverside",place-kencl,Kenmore,42.349011,-71.095634
+70152,Hynes Convention Center,Park Street & North,place-hymnl,Hynes Convention Center,42.347888,-71.087903
+70153,Hynes Convention Center,Kenmore & West,place-hymnl,Hynes Convention Center,42.347888,-71.087903
+70154,Copley,Park Street & North,place-coecl,Copley,42.349871,-71.078049
+70155,Copley,"Kenmore & West, Heath Street",place-coecl,Copley,42.350126,-71.077376
+70156,Arlington,Park Street & North,place-armnl,Arlington,42.351902,-71.070893
+70157,Arlington,Copley & West,place-armnl,Arlington,42.351902,-71.070893
+70158,Boylston,Park Street & North,place-boyls,Boylston,42.352531,-71.064682
+70159,Boylston,Copley & West,place-boyls,Boylston,42.353214,-71.064545
+70160,Riverside,Park Street & North,place-river,Riverside,42.337317,-71.252256
+70161,Riverside,Park Street & North,place-river,Riverside,42.337348,-71.252236
+70162,Woodland,Park Street & North,place-woodl,Woodland,42.332703,-71.243055
+70163,Woodland,Riverside,place-woodl,Woodland,42.333094,-71.243659
+70164,Waban,Park Street & North,place-waban,Waban,42.325695,-71.230476
+70165,Waban,Riverside,place-waban,Waban,42.325967,-71.230714
+70166,Eliot,Park Street & North,place-eliot,Eliot,42.318871,-71.21642
+70167,Eliot,Riverside,place-eliot,Eliot,42.319214,-71.216949
+70168,Newton Highlands,Park Street & North,place-newtn,Newton Highlands,42.322738,-71.205082
+70169,Newton Highlands,Riverside,place-newtn,Newton Highlands,42.32253,-71.205421
+70170,Newton Centre,Park Street & North,place-newto,Newton Centre,42.329552,-71.192024
+70171,Newton Centre,Riverside,place-newto,Newton Centre,42.3294,-71.192622
+70172,Chestnut Hill,Park Street & North,place-chhil,Chestnut Hill,42.326799,-71.164146
+70173,Chestnut Hill,Riverside,place-chhil,Chestnut Hill,42.326782,-71.16478
+70174,Reservoir,Park Street & North,place-rsmnl,Reservoir,42.335181,-71.147879
+70175,Reservoir,Riverside,place-rsmnl,Reservoir,42.335163,-71.148601
+70176,Beaconsfield,Park Street & North,place-bcnfd,Beaconsfield,42.335625,-71.140112
+70177,Beaconsfield,Riverside,place-bcnfd,Beaconsfield,42.335912,-71.140903
+70178,Brookline Hills,Park Street & North,place-brkhl,Brookline Hills,42.331293,-71.126406
+70179,Brookline Hills,Riverside,place-brkhl,Brookline Hills,42.331413,-71.127025
+70180,Brookline Village,Park Street & North,place-bvmnl,Brookline Village,42.332614,-71.116751
+70181,Brookline Village,Riverside,place-bvmnl,Brookline Village,42.33257,-71.117041
+70182,Longwood,Park Street & North,place-longw,Longwood,42.341808,-71.109777
+70183,Longwood,Riverside,place-longw,Longwood,42.341571,-71.110147
+70186,Fenway,Park Street & North,place-fenwy,Fenway,42.345328,-71.104269
+70187,Fenway,Riverside,place-fenwy,Fenway,42.345029,-71.104968
+70196,Park Street,Boston College,place-pktrm,Park Street,42.356126,-71.062792
+70197,Park Street,Cleveland Circle,place-pktrm,Park Street,42.355737,-71.063151
+70198,Park Street,Riverside,place-pktrm,Park Street,42.356137,-71.062884
+70199,Park Street,Heath Street,place-pktrm,Park Street,42.355738,-71.063207
+70200,Park Street,Government Center & North,place-pktrm,Park Street,42.355965,-71.062723
+70201,Government Center,North Station & North,place-gover,Government Center,42.359705,-71.059215
+70202,Government Center,Copley & West,place-gover,Government Center,42.359705,-71.059215
+70203,Haymarket,North Station & North,place-haecl,Haymarket,42.363021,-71.05829
+70204,Haymarket,Copley & West,place-haecl,Haymarket,42.363021,-71.05829
+70205,North Station,Lechmere & North,place-north,North Station,42.36528,-71.060205
+70206,North Station,Copley & West,place-north,North Station,42.36528,-71.060205
+70207,Science Park/West End,Lechmere & North,place-spmnl,Science Park/West End,42.366664,-71.067666
+70208,Science Park/West End,Copley & West,place-spmnl,Science Park/West End,42.366664,-71.067666
+70211,Saint Mary's Street,Cleveland Circle,place-smary,Saint Mary's Street,42.345884,-71.107697
+70212,Saint Mary's Street,Park Street & North,place-smary,Saint Mary's Street,42.346007,-71.107166
+70213,Hawes Street,Cleveland Circle,place-hwsst,Hawes Street,42.344758,-71.111761
+70214,Hawes Street,Park Street & North,place-hwsst,Hawes Street,42.344867,-71.111157
+70215,Kent Street,Cleveland Circle,place-kntst,Kent Street,42.344117,-71.114097
+70216,Kent Street,Park Street & North,place-kntst,Kent Street,42.343927,-71.114569
+70217,Saint Paul Street,Cleveland Circle,place-stpul,Saint Paul Street,42.343352,-71.116884
+70218,Saint Paul Street,Park Street & North,place-stpul,Saint Paul Street,42.34338,-71.116503
+70219,Coolidge Corner,Cleveland Circle,place-cool,Coolidge Corner,42.342274,-71.120915
+70220,Coolidge Corner,Park Street & North,place-cool,Coolidge Corner,42.342028,-71.121685
+70223,Summit Avenue,Cleveland Circle,place-sumav,Summit Avenue,42.340841,-71.126521
+70224,Summit Avenue,Park Street & North,place-sumav,Summit Avenue,42.340953,-71.125978
+70225,Brandon Hall,Cleveland Circle,place-bndhl,Brandon Hall,42.339974,-71.129265
+70226,Brandon Hall,Park Street & North,place-bndhl,Brandon Hall,42.339993,-71.128804
+70229,Washington Square,Cleveland Circle,place-bcnwa,Washington Square,42.339471,-71.135139
+70230,Washington Square,Park Street & North,place-bcnwa,Washington Square,42.339519,-71.134587
+70231,Tappan Street,Cleveland Circle,place-tapst,Tappan Street,42.338498,-71.138731
+70232,Tappan Street,Park Street & North,place-tapst,Tappan Street,42.338567,-71.13819
+70233,Dean Road,Cleveland Circle,place-denrd,Dean Road,42.337621,-71.142706
+70234,Dean Road,Park Street & North,place-denrd,Dean Road,42.337628,-71.142309
+70235,Englewood Avenue,Cleveland Circle,place-engav,Englewood Avenue,42.336964,-71.145867
+70236,Englewood Avenue,Park Street & North,place-engav,Englewood Avenue,42.337199,-71.144382
+70237,Cleveland Circle,Exit Only,place-clmnl,Cleveland Circle,42.336216,-71.149201
+70238,Cleveland Circle,Park Street & North,place-clmnl,Cleveland Circle,42.336252,-71.148774
+70239,Prudential,Heath Street,place-prmnl,Prudential,42.34557,-71.081696
+70240,Prudential,Park Street & North,place-prmnl,Prudential,42.34557,-71.081696
+70241,Symphony,Heath Street,place-symcl,Symphony,42.342687,-71.085056
+70242,Symphony,Park Street & North,place-symcl,Symphony,42.342687,-71.085056
+70243,Northeastern University,Heath Street,place-nuniv,Northeastern University,42.339897,-71.09021
+70244,Northeastern University,Park Street & North,place-nuniv,Northeastern University,42.340222,-71.0892
+70245,Museum of Fine Arts,Heath Street,place-mfa,Museum of Fine Arts,42.337875,-71.09524
+70246,Museum of Fine Arts,Park Street & North,place-mfa,Museum of Fine Arts,42.338017,-71.094682
+70247,Longwood Medical Area,Heath Street,place-lngmd,Longwood Medical Area,42.33608,-71.099883
+70248,Longwood Medical Area,Park Street & North,place-lngmd,Longwood Medical Area,42.336217,-71.099328
+70249,Brigham Circle,Heath Street,place-brmnl,Brigham Circle,42.334331,-71.104487
+70250,Brigham Circle,Park Street & North,place-brmnl,Brigham Circle,42.334846,-71.103017
+70251,Fenwood Road,Heath Street,place-fenwd,Fenwood Road,42.33374,-71.105721
+70252,Fenwood Road,Park Street & North,place-fenwd,Fenwood Road,42.333706,-71.105583
+70253,Mission Park,Heath Street,place-mispk,Mission Park,42.333279,-71.109276
+70254,Mission Park,Park Street & North,place-mispk,Mission Park,42.333092,-71.10968
+70255,Riverway,Heath Street,place-rvrwy,Riverway,42.331391,-71.111925
+70256,Riverway,Park Street & North,place-rvrwy,Riverway,42.331871,-71.111961
+70257,Back of the Hill,Heath Street,place-bckhl,Back of the Hill,42.329369,-71.111046
+70258,Back of the Hill,Park Street & North,place-bckhl,Back of the Hill,42.329399,-71.110931
+70260,Heath Street,Green Line,place-hsmnl,Heath Street,42.328316,-71.110252
+70261,Ashmont,Mattapan Line,place-asmnl,Ashmont,42.283768,-71.063191
+70263,Cedar Grove,Mattapan,place-cedgr,Cedar Grove,42.279546,-71.060392
+70264,Cedar Grove,Ashmont,place-cedgr,Cedar Grove,42.279693,-71.060381
+70265,Butler,Mattapan,place-butlr,Butler,42.272449,-71.062513
+70266,Butler,Ashmont,place-butlr,Butler,42.272477,-71.062438
+70267,Milton,Mattapan,place-miltt,Milton,42.270388,-71.067253
+70268,Milton,Ashmont,place-miltt,Milton,42.270308,-71.067289
+70269,Central Avenue,Mattapan,place-cenav,Central Avenue,42.270054,-71.073523
+70270,Central Avenue,Ashmont,place-cenav,Central Avenue,42.270001,-71.073358
+70271,Valley Road,Mattapan,place-valrd,Valley Road,42.268389,-71.081504
+70272,Valley Road,Ashmont,place-valrd,Valley Road,42.268347,-71.081343
+70273,Capen Street,Mattapan,place-capst,Capen Street,42.267589,-71.087139
+70274,Capen Street,Ashmont,place-capst,Capen Street,42.267563,-71.087338
+70275,Mattapan,Exit Only,place-matt,Mattapan,42.267625,-71.092389
+70276,Mattapan,Ashmont,place-matt,Mattapan,42.267559,-71.092233
+70278,Assembly,Forest Hills,place-astao,Assembly,42.392331,-71.077262
+70279,Assembly,Oak Grove,place-astao,Assembly,42.392336,-71.07718
+70501,Lechmere,"Union Square, Medford/Tufts",place-lech,Lechmere,42.371566,-71.076457
+70502,Lechmere,Copley & West,place-lech,Lechmere,42.370989,-71.07586
+70503,Union Square,Copley & West,place-unsqu,Union Square,42.377024,-71.093964
+70504,Union Square,Copley & West,place-unsqu,Union Square,42.37699,-71.093993
+70505,Gilman Square,Medford/Tufts,place-gilmn,Gilman Square,42.388043,-71.096956
+70506,Gilman Square,Copley & West,place-gilmn,Gilman Square,42.387831,-71.096629
+70507,Magoun Square,Medford/Tufts,place-mgngl,Magoun Square,42.394357,-71.106824
+70508,Magoun Square,Copley & West,place-mgngl,Magoun Square,42.39405,-71.106688
+70509,Ball Square,Medford/Tufts,place-balsq,Ball Square,42.40038,-71.111331
+70510,Ball Square,Copley & West,place-balsq,Ball Square,42.400103,-71.111207
+70511,Medford/Tufts,Medford/Tufts,place-mdftf,Medford/Tufts,42.408306,-71.11728
+70512,Medford/Tufts,Copley & West,place-mdftf,Medford/Tufts,42.40828,-71.117339
+70513,East Somerville,Medford/Tufts,place-esomr,East Somerville,42.379881,-71.087032
+70514,East Somerville,Copley & West,place-esomr,East Somerville,42.379624,-71.086829
+70838,Bowdoin,Exit Only,place-bomnl,Bowdoin,42.361365,-71.062037
+71150,Kenmore,Park Street & North,place-kencl,Kenmore,42.348923,-71.095098
+71151,Kenmore,Boston College,place-kencl,Kenmore,42.348981,-71.095632
+71199,Park Street,Drop-off Only,place-pktrm,Park Street,42.356395,-71.062424
+Alewife-01,Alewife,Track 1,place-alfcl,Alewife,42.396218,-71.1407
+Alewife-02,Alewife,Track 2,place-alfcl,Alewife,42.396071,-71.140695
+Braintree-01,Braintree,Track 1,place-brntn,Braintree,42.207428,-71.0016
+Braintree-02,Braintree,Track 2,place-brntn,Braintree,42.207428,-71.001704
+Forest Hills-01,Forest Hills,Track 1,place-forhl,Forest Hills,42.30088,-71.114005
+Forest Hills-02,Forest Hills,Track 2,place-forhl,Forest Hills,42.300972,-71.114283
+Oak Grove-01,Oak Grove,Track 1,place-ogmnl,Oak Grove,42.437735,-71.070837
+Oak Grove-02,Oak Grove,Track 2,place-ogmnl,Oak Grove,42.437727,-71.070905
+Union Square-01,Union Square,Track 1,place-unsqu,Union Square,42.377024,-71.093964
+Union Square-02,Union Square,Track 2,place-unsqu,Union Square,42.37699,-71.093993

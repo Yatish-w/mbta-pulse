@@ -1,0 +1,9 @@
+route_id,route_name,color,route_type,direction_0,direction_1
+Red,Red Line,#DA291C,1,Ashmont/Braintree,Alewife
+Mattapan,Mattapan Line,#DA291C,0,Mattapan,Ashmont
+Orange,Orange Line,#ED8B00,1,Forest Hills,Oak Grove
+Green-B,Green Line B,#00843D,0,Boston College,Government Center
+Green-C,Green Line C,#00843D,0,Cleveland Circle,Government Center
+Green-D,Green Line D,#00843D,0,Riverside,Union Square
+Green-E,Green Line E,#00843D,0,Heath Street,Medford/Tufts
+Blue,Blue Line,#003DA5,1,Bowdoin,Wonderland

@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: vehicle_positions
+        description: One row per (vehicle, position timestamp), written by the Kafka consumer.
+        loaded_at_field: fetched_at
+        freshness:
+          warn_after: { count: 5, period: minute }
+          error_after: { count: 60, period: minute }

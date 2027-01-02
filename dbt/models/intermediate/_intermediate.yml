@@ -1,0 +1,8 @@
+version: 2
+
+models:
+  - name: int_stop_visits
+    description: One row per train per stop it approached, with the inferred departure time.
+    columns:
+      - name: visit_id
+        tests: [not_null, unique]

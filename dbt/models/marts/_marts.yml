@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: fct_stop_passages
+    description: Every time a train left a stop. dwell_s is set only when the train was seen stopped at the platform.
+    columns:
+      - name: passage_id
+        tests: [not_null, unique]
+      - name: station_name
+        tests:
+          - not_null:
+              config:
+                severity: warn
+      - name: departed_at
+        tests: [not_null]
+
+  - name: fct_headways
+    description: Seconds between consecutive trains of the same line and direction leaving the same station.
+    columns:
+      - name: passage_id
+        tests: [not_null, unique]
+      - name: headway_s
+        tests: [not_null]
+
+  - name: agg_route_hourly
+    description: Headway regularity per line, direction and hour (Eastern time).
+    tests:
+      - unique_combination:
+          arguments:
+            columns: [route_id, direction_id, service_date, hour_et]

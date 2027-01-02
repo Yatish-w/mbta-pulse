@@ -25,3 +25,8 @@ jobs:
       - name: Create schema
         run: psql postgresql://pulse:pulse@localhost:5432/pulse -f sql/001_raw.sql
       - run: python -m pytest -v
+      - name: Load a 2-hour sample of real data
+        run: gunzip -c tests/fixtures/raw_sample.csv.gz | psql postgresql://pulse:pulse@localhost:5432/pulse -c "\copy raw.vehicle_positions from stdin with csv header"
+      - name: dbt build (seeds, models, tests)
+        working-directory: dbt
+        run: dbt build --profiles-dir .
